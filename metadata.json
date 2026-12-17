@@ -1,0 +1,6 @@
+{
+  "name": "ObsGyn Viva",
+  "description": "Rapid-Crack Master Guide for Gynaecology & Obstetrics Final Professional Viva, Box Cards, Long Cases, Examiner Traps, and 5-Min Formulas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
